@@ -853,6 +853,19 @@
           display: inline-flex; /* drží původní vzhled pilulky */
         }
       }
+
+      /* Vánoce 2026 – po 11. 1. 2027 smazat (skrývá se samo) */
+      .xmas-hero{color:var(--ink);text-shadow:none;margin-top:1.4rem;padding:1rem 1.2rem;border-radius:14px;background:#fff;border:2px solid #b23b3b33;box-shadow:var(--shadow);max-width:560px}
+      .xmas-hero strong{color:#b23b3b}
+      .xmas-hero p{margin:.3rem 0 0;color:var(--ink)}
+      .xmas-hero a{color:var(--brand);font-weight:600}
+      .xmas-box{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border-top:4px solid #b23b3b;padding:1.3rem 1.5rem;margin-bottom:1.5rem}
+      .xmas-box h3{margin:0 0 .6rem;color:#b23b3b}
+      .xmas-box table{width:100%;border-collapse:collapse}
+      .xmas-box td{padding:.35rem .2rem;border-bottom:1px solid #e6eee9;vertical-align:top}
+      .xmas-box td:first-child{white-space:nowrap;padding-right:1rem;font-weight:600}
+      .xmas-box .zav{color:#b23b3b;font-weight:600}
+      .xmas-box .open{margin:.9rem 0 .2rem;font-size:1.15rem;font-weight:700;color:#b23b3b}
     </style>
     <script type="application/ld+json">
       {
@@ -1053,6 +1066,12 @@
           <div class="hero-cta">
             <a class="btn" href="#nabidka">Prohlédnout nabídku</a>
             <a class="btn secondary" href="tel:+420608409246">Zavolat</a>
+          </div>
+
+          <div class="xmas-hero xmas">
+            <strong>Vánoční provozní doba:</strong> 24. 12. – 10. 1. máme zavřeno, otevíráme 11. 1. 2027.
+            <a href="#hodiny">Celý rozpis</a>
+            <p>Děkujeme za přízeň a přejeme všem požehnané vánoční svátky a šťastný a zdravý nový rok.</p>
           </div>
         </div>
 
@@ -1736,6 +1755,20 @@
           <h2>Otevírací doba</h2>
           <a href="#kontakt" class="btn secondary">Máte dotaz?</a>
         </div>
+        <div class="xmas-box xmas fade-in">
+          <h3>Vánoční provozní doba</h3>
+          <table aria-label="Vánoční provozní doba">
+            <tbody>
+              <tr><td>So 19. 12.</td><td class="zav">Zavřeno</td></tr>
+              <tr><td>Ne 20. 12.</td><td>Zlatá neděle 9:00–11:00</td></tr>
+              <tr><td>Po 21. – St 23. 12.</td><td>9:00–12:30, 13:30–17:00</td></tr>
+              <tr><td>24. – 26. 12.</td><td class="zav">Vánoční svátky, zavřeno</td></tr>
+              <tr><td>27. 12. – 10. 1.</td><td class="zav">Dovolená a inventura, zavřeno</td></tr>
+            </tbody>
+          </table>
+          <p class="open">Otevíráme v novém roce 11. 1. 2027</p>
+          <p class="small">Přejeme všem požehnané vánoční svátky a v novém roce hodně štěstí, zdraví, pohodu a klid.</p>
+        </div>
         <div class="grid two">
           <div class="card fade-in">
             <div class="content">
@@ -2104,5 +2137,6 @@
       document.addEventListener("scroll", parallax, { passive: true });
       parallax();
     </script>
-  </body>
+      <script>if(new Date()>=new Date("2027-01-11T00:00:00+01:00"))document.querySelectorAll(".xmas").forEach(function(e){e.remove()});</script>
+</body>
 </html>
